@@ -1,0 +1,47 @@
+EMINENT FARMHOUSE SOLUTIONS — NETLIFY LIVE REVIEWS + PHOTO GALLERY
+
+WHAT THIS PACKAGE INCLUDES
+- Updated mobile-friendly poultry website.
+- Farm gallery using the supplied poultry-farm photo and an egg photograph.
+- Customer review form with required permission-to-publish checkbox.
+- Reviews appear automatically on the website after submission.
+- The website reads reviews from Netlify Forms. If you delete a review submission in Netlify Forms, it disappears from the public list on the next refresh (the page refreshes every 30 seconds).
+- A Netlify Function securely reads the Netlify Forms API. The API token is server-side only.
+
+IMPORTANT: THIS PACKAGE HAS NOT BEEN DEPLOYED.
+The Netlify Function must be deployed with the site. A simple drag-and-drop of index.html alone will NOT publish the function.
+
+NETLIFY ENVIRONMENT VARIABLES
+In Netlify, open the Eminent Farmhouse site:
+1. Go to Site configuration (or Project configuration) > Environment variables.
+2. Add:
+   NETLIFY_AUTH_TOKEN = [your Netlify personal access token]
+   NETLIFY_SITE_ID = e599cdb1-13c0-4d9f-926c-e2ea4081216a
+3. Save the variables. Keep NETLIFY_AUTH_TOKEN private. Never paste it into index.html, a public file, or a public GitHub repository.
+4. Redeploy the site after adding the variables.
+
+DEPLOYMENT
+Deploy the whole extracted folder through a Netlify-supported build/deploy method that includes Functions, such as:
+- Connect this folder's Git repository to Netlify; or
+- Use Netlify CLI from the project folder with a linked Netlify site.
+
+Do not use a static-only drag-and-drop deploy for this version, because it will omit netlify/functions/reviews.mjs.
+
+REVIEW FORM
+- The form name is customer-review.
+- Netlify Forms must be enabled for the site.
+- Keep the permission_to_publish field and its required checkbox.
+- Only submissions with permission_to_publish=yes are displayed.
+- Spam submissions are excluded.
+- The API function reads up to the latest 100 submissions.
+
+GALLERY
+- assets/poultry-farm.png is the poultry photo supplied with this package.
+- The egg image is served from Unsplash. Internet access is required to display it.
+- The gallery's poultry captions describe the images, not a claim that every image was taken at your own farm.
+
+BUSINESS DETAILS
+WhatsApp: +234 802 919 3458
+Email: mazieminent@gmail.com
+Hours: 8:00 AM – 6:00 PM
+Address: Afugiri, Umuahia, Abia State, Nigeria
